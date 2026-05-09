@@ -4,7 +4,7 @@ This collection contains three modern and responsive frontend web pages created 
 
 Each webpage was designed with a unique concept and visual style:
 
-- A Pokémon-inspired landing page with bold typography and split layouts.
+- A E-commerce landing page with bold typography and split layouts.
 - A futuristic product showcase UI featuring modern ecommerce design patterns.
 - A luxury restaurant and drinks landing page with elegant dark-themed visuals and interactive card layouts.
 
